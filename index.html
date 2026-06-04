@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>VoyageCI</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet"/>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css" rel="stylesheet"/>
+  <style>
+    .navbar { background:#0d3b66 !important; }
+    .navbar-brand { color:#ffd166 !important; font-weight:700; font-size:1.4rem; }
+    .nav-link { color:#ccc !important; }
+    .nav-link:hover { color:#ffd166 !important; }
+    .hero {
+      background: linear-gradient(rgba(0,0,0,.55),rgba(0,0,0,.55)),
+        url('https://images.unsplash.com/photo-1506929562872-bb421503ef21?w=1400') center/cover;
+      min-height:92vh; display:flex; align-items:center; justify-content:center;
+      text-align:center; color:#fff;
+    }
+    .hero h1 { font-size:3.2rem; font-weight:700; }
+    .hero p { color:#ffd166; font-size:1.1rem; }
+    .btn-yellow { background:#ffd166; color:#0d3b66; font-weight:600; border:none; padding:.8rem 2.5rem; border-radius:3px; }
+    .btn-yellow:hover { background:#ffe599; }
+    #destinations { background:#f0f7ff; padding:5rem 0; }
+    #destinations h2 { color:#0d3b66; font-weight:700; }
+    .dest-card { border:none; border-radius:10px; overflow:hidden; box-shadow:0 4px 15px rgba(0,0,0,.1); transition:transform .3s; }
+    .dest-card:hover { transform:translateY(-6px); }
+    .dest-card img { height:200px; object-fit:cover; width:100%; }
+    .dest-card .card-title { color:#0d3b66; font-weight:600; }
+    #voyages { padding:5rem 0; }
+    #voyages h2 { color:#0d3b66; font-weight:700; }
+    .accordion-button:not(.collapsed) { background:#ffd166; color:#0d3b66; }
+    .voir-details { color:#0d3b66; font-weight:600; text-decoration:none; }
+    #contact { background:#0d3b66; padding:5rem 0; color:#fff; }
+    #contact h2 { color:#ffd166; font-weight:700; }
+    #contact .form-control { background:#1a4f7a; border:1px solid #2a6a9a; color:#fff; }
+    #contact .form-control::placeholder { color:#99b; }
+    #contact .form-control:focus { border-color:#ffd166; box-shadow:none; background:#1a4f7a; color:#fff; }
+    #contact label { color:#ccc; }
+    footer { background:#07243f; color:#aaa; padding:2rem 0; text-align:center; }
+    footer a { color:#ffd166; margin:0 .5rem; font-size:1.3rem; }
+  </style>
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg sticky-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">✈ VoyageCI</a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navMenu">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#hero">Accueil</a></li>
+        <li class="nav-item"><a class="nav-link" href="#destinations">Destinations</a></li>
+        <li class="nav-item"><a class="nav-link" href="#voyages">Circuits</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
+
+<section id="hero" class="hero">
+  <div>
+    <h1>Explorez le Monde<br>avec Nous</h1>
+    <p class="mt-2">Des voyages sur mesure pour des souvenirs inoubliables</p>
+    <a href="#destinations" class="btn btn-yellow mt-4 me-2">Nos Destinations</a>
+    <a href="#contact" class="btn btn-outline-light mt-4">Nous Contacter</a>
+  </div>
+</section>
+
+<section id="destinations">
+  <div class="container">
+    <div class="text-center mb-5"><h2>Destinations Populaires</h2></div>
+    <div class="row g-4">
+      <div class="col-md-4">
+        <div class="dest-card card">
+          <img src="https://images.unsplash.com/photo-1552465011-b4e21bf6e79a?w=600" alt="Paris"/>
+          <div class="card-body">
+            <h5 class="card-title">Paris, France</h5>
+            <p class="card-text text-muted">La ville lumière avec sa culture et la Tour Eiffel.</p>
+            <span class="badge" style="background:#ffd166;color:#0d3b66;">Europe</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="dest-card card">
+          <img src="https://images.unsplash.com/photo-1503899036084-c55cdd92da26?w=600" alt="Tokyo"/>
+          <div class="card-body">
+            <h5 class="card-title">Tokyo, Japon</h5>
+            <p class="card-text text-muted">Entre tradition et modernité, une expérience unique.</p>
+            <span class="badge" style="background:#ffd166;color:#0d3b66;">Asie</span>
+          </div>
+        </div>
+      </div>
+      <div class="col-md-4">
+        <div class="dest-card card">
+          <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?w=600" alt="Maldives"/>
+          <div class="card-body">
+            <h5 class="card-title">Maldives</h5>
+            <p class="card-text text-muted">Eaux cristallines et sable blanc pour un séjour paradisiaque.</p>
+            <span class="badge" style="background:#ffd166;color:#0d3b66;">Océan Indien</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="voyages">
+  <div class="container">
+    <div class="text-center mb-5"><h2>Voyages Organisés</h2></div>
+    <div class="row justify-content-center">
+      <div class="col-md-8">
+        <div class="accordion" id="accordionVoyages">
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#v1">
+                🗼 Circuit Europe — 10 jours
+              </button>
+            </h2>
+            <div id="v1" class="accordion-collapse collapse show" data-bs-parent="#accordionVoyages">
+              <div class="accordion-body">
+                Paris, Rome et Barcelone en 10 jours. Hôtels 4★ et transport inclus.
+                <br/><a href="#contact" class="voir-details mt-2 d-inline-block">Voir les détails →</a>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#v2">
+                🌸 Circuit Asie — 14 jours
+              </button>
+            </h2>
+            <div id="v2" class="accordion-collapse collapse" data-bs-parent="#accordionVoyages">
+              <div class="accordion-body">
+                Tokyo, Kyoto et Bangkok en 14 jours. Immersion culturelle complète.
+                <br/><a href="#contact" class="voir-details mt-2 d-inline-block">Voir les détails →</a>
+              </div>
+            </div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header">
+              <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#v3">
+                🌊 Circuit Îles — 7 jours
+              </button>
+            </h2>
+            <div id="v3" class="accordion-collapse collapse" data-bs-parent="#accordionVoyages">
+              <div class="accordion-body">
+                Maldives en 7 jours tout inclus. Plongée et couchers de soleil inoubliables.
+                <br/><a href="#contact" class="voir-details mt-2 d-inline-block">Voir les détails →</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="container">
+    <div class="text-center mb-5"><h2>Planifiez votre Voyage</h2></div>
+    <div class="row justify-content-center">
+      <div class="col-md-7">
+        <form>
+          <div class="row g-3">
+            <div class="col-md-6">
+              <label class="form-label">Nom</label>
+              <input type="text" class="form-control" placeholder="Votre nom"/>
+            </div>
+            <div class="col-md-6">
+              <label class="form-label">Email</label>
+              <input type="email" class="form-control" placeholder="vous@exemple.com"/>
+            </div>
+            <div class="col-12">
+              <label class="form-label">Destination d'intérêt</label>
+              <select class="form-control">
+                <option>Paris, France</option>
+                <option>Tokyo, Japon</option>
+                <option>Maldives</option>
+                <option>Autre</option>
+              </select>
+            </div>
+            <div class="col-12">
+              <label class="form-label">Message</label>
+              <textarea class="form-control" rows="4" placeholder="Votre message..."></textarea>
+            </div>
+            <div class="col-12 text-center">
+              <button type="submit" class="btn btn-yellow px-5">Envoyer</button>
+            </div>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>© 2025 VoyageCI — Tous droits réservés</p>
+  <div class="mt-2">
+    <a href="#"><i class="bi bi-facebook"></i></a>
+    <a href="#"><i class="bi bi-instagram"></i></a>
+    <a href="#"><i class="bi bi-twitter-x"></i></a>
+    <a href="#"><i class="bi bi-whatsapp"></i></a>
+  </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
